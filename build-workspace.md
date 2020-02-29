@@ -13,5 +13,5 @@ or application options can be set up directly:
 
 ***
 ### Aliases
-"build" "compile" "compile-all" "rebuild" 
+`build` `compile` `compile-all` `rebuild`
 
