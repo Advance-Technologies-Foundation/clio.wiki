@@ -4,7 +4,7 @@ Command extracted package from *.gz file to folder
 ### Examples
 Extract package to the folder with the same name in the current folder:
 
-`clio extract <package name>.gz`
+`clio extract <package name>`
 
 Extract package to the folder with the same name in the specified folder:
 
