@@ -14,4 +14,4 @@ Ping new application with specified credentials:
 
 ***
 ### Aliases
-"ping"
+`ping`
