@@ -17,7 +17,8 @@ For uninstall clio
 
 `dotnet tool uninstall clio --global`
 
-Help and examples
-For display command help use:
+# Help and examples
+
+Display help for selected command:
 
 `clio <COMMAND_NAME> --help`
