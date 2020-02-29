@@ -1,7 +1,7 @@
 **Clio** - is a Creatio command-line interface utility that makes possible
 development in the local file system and to build automation CI/CD processes.
 
-# Installation
+**Installation**
 
 For use in CI/CD systems, you must download [latest release](https://github.com/Advance-Technologies-Foundation/clio/releases)
 
