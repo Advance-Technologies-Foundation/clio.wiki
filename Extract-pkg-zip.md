@@ -7,4 +7,4 @@ Extract package to the folder with the same name in the current folder:
 
 Extract package to the folder with the same name in the specified folder:
 
-`clio extract C:\packages\gz\cliogate.gz -d C:\packages\sources'
+`clio extract C:\packages\gz\cliogate.gz -d C:\packages\sources`
