@@ -1,7 +1,7 @@
 [Introduction](https://github.com/Advance-Technologies-Foundation/clio/wiki/Introduction)
 
-### [Commands]
+### Commands
 
-[Extract package](https://github.com/Advance-Technologies-Foundation/clio/wiki/Extract-pkg-zip)
+* [Extract package](https://github.com/Advance-Technologies-Foundation/clio/wiki/Extract-pkg-zip)
 
-[Restart application](https://github.com/Advance-Technologies-Foundation/clio/wiki/Restart-web-app)
+* [Restart application](https://github.com/Advance-Technologies-Foundation/clio/wiki/Restart-web-app)
