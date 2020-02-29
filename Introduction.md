@@ -1,4 +1,5 @@
-Command Line Interface Clio is the utility for the integration [Creatio platform](https://www.creatio.com) with development and CI/CD tools.
+**Clio** - is a Creatio command-line interface utility that makes possible
+development in the local file system and to build automation CI/CD processes.
 
 # Installation
 
