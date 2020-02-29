@@ -12,4 +12,4 @@ Extract package to the folder with the same name in the specified folder:
 
 ***
 ### Aliases
-"extract" "unzip"
+`extract` `unzip`
