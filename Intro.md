@@ -8,3 +8,16 @@ For use in CI/CD systems you must download latest release binaries from [latest 
 For use in the development process, you must install via [global nuget tool](https://www.nuget.org/packages/clio/)
 
 `dotnet tool install clio --global`
+
+For update clio
+
+`dotnet tool uninstall clio --global`
+
+For uninstall clio
+
+`dotnet tool uninstall clio --global`
+
+Help and examples
+For display command help use:
+
+`clio <COMMAND_NAME> --help`
