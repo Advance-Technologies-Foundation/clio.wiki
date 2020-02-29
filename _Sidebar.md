@@ -1,6 +1,6 @@
 ### General
 
-[Introduction](https://github.com/Advance-Technologies-Foundation/clio/wiki/Introduction)
+[Installation](https://github.com/Advance-Technologies-Foundation/clio/wiki/Installation)
 
 ### Commands
 
