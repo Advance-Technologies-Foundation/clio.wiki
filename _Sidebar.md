@@ -15,3 +15,5 @@
 * [Ping application](https://github.com/Advance-Technologies-Foundation/clio/wiki/Ping-app)
 
 * [Open application](https://github.com/Advance-Technologies-Foundation/clio/wiki/open-web-app)
+
+* [Build workspace](https://github.com/Advance-Technologies-Foundation/clio/wiki/build-workspace)
