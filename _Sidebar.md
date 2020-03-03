@@ -8,12 +8,12 @@
 
 ### Commands
 
-* [Extract package](https://github.com/Advance-Technologies-Foundation/clio/wiki/Extract-pkg-zip)
+* [Extract](https://github.com/Advance-Technologies-Foundation/clio/wiki/Extract-pkg-zip)
 
-* [Restart application](https://github.com/Advance-Technologies-Foundation/clio/wiki/Restart-web-app)
+* [Restart](https://github.com/Advance-Technologies-Foundation/clio/wiki/Restart-web-app)
 
-* [Ping application](https://github.com/Advance-Technologies-Foundation/clio/wiki/Ping-app)
+* [Ping](https://github.com/Advance-Technologies-Foundation/clio/wiki/Ping-app)
 
-* [Open application](https://github.com/Advance-Technologies-Foundation/clio/wiki/open-web-app)
+* [Open](https://github.com/Advance-Technologies-Foundation/clio/wiki/open-web-app)
 
 * [Build workspace](https://github.com/Advance-Technologies-Foundation/clio/wiki/build-workspace)
