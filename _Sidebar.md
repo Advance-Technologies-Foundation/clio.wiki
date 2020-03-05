@@ -25,3 +25,5 @@
 * [unreg-web-app](https://github.com/Advance-Technologies-Foundation/clio/wiki/unreg-web-app)
 
 * [show-web-app-list](https://github.com/Advance-Technologies-Foundation/clio/wiki/show-web-app-list)
+
+* [generate-pkg-zip](https://github.com/Advance-Technologies-Foundation/clio/wiki/generate-pkg-zip)
