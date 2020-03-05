@@ -23,3 +23,5 @@
 * [reg-web-app](https://github.com/Advance-Technologies-Foundation/clio/wiki/reg-web-app)
 
 * [unreg-web-app](https://github.com/Advance-Technologies-Foundation/clio/wiki/unreg-web-app)
+
+* [show-web-app-list](https://github.com/Advance-Technologies-Foundation/clio/wiki/show-web-app-list)
