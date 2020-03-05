@@ -27,3 +27,5 @@
 * [generate-pkg-zip](https://github.com/Advance-Technologies-Foundation/clio/wiki/generate-pkg-zip)
 
 * [extract-pkg-zip](https://github.com/Advance-Technologies-Foundation/clio/wiki/extract-pkg-zip)
+
+* [push-pkg](https://github.com/Advance-Technologies-Foundation/clio/wiki/push-pkg)
