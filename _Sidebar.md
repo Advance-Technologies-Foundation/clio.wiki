@@ -8,9 +8,9 @@
 
 ### Commands
 
-* [restart-web-app](https://github.com/Advance-Technologies-Foundation/clio/wiki/Restart-web-app)
+* [restart-web-app](https://github.com/Advance-Technologies-Foundation/clio/wiki/restart-web-app)
 
-* [ping-app](https://github.com/Advance-Technologies-Foundation/clio/wiki/Ping-app)
+* [ping-app](https://github.com/Advance-Technologies-Foundation/clio/wiki/ping-app)
 
 * [open-web-app](https://github.com/Advance-Technologies-Foundation/clio/wiki/open-web-app)
 
