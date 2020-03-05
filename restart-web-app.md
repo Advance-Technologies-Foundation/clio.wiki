@@ -6,11 +6,11 @@ Restart Creatio application needs to apply any changes of workspace assembly or 
 
 Restart registered application by name:
 
-`clio restart-app <application name>`
+`clio restart <application name>`
 
 Restart application with specified credentials:
 
-`clio restart-app -u <application uri> -l <login> -p <password>`
+`clio restart -u <application uri> -l <login> -p <password>`
 
 ***
 ### Aliases:
