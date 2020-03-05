@@ -19,3 +19,5 @@
 * [Build workspace](https://github.com/Advance-Technologies-Foundation/clio/wiki/build-workspace)
 
 * [Clear Redis DB](https://github.com/Advance-Technologies-Foundation/clio/wiki/clear-redis-db)
+
+* [Reg web app](https://github.com/Advance-Technologies-Foundation/clio/wiki/reg-web-app)
