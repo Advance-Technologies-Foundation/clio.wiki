@@ -8,18 +8,18 @@
 
 ### Commands
 
-* [Extract](https://github.com/Advance-Technologies-Foundation/clio/wiki/Extract-pkg-zip)
+* [extract](https://github.com/Advance-Technologies-Foundation/clio/wiki/Extract-pkg-zip)
 
-* [Restart](https://github.com/Advance-Technologies-Foundation/clio/wiki/Restart-web-app)
+* [restart-web-app](https://github.com/Advance-Technologies-Foundation/clio/wiki/Restart-web-app)
 
-* [Ping](https://github.com/Advance-Technologies-Foundation/clio/wiki/Ping-app)
+* [ping-app](https://github.com/Advance-Technologies-Foundation/clio/wiki/Ping-app)
 
-* [Open](https://github.com/Advance-Technologies-Foundation/clio/wiki/open-web-app)
+* [open-web-app](https://github.com/Advance-Technologies-Foundation/clio/wiki/open-web-app)
 
-* [Build workspace](https://github.com/Advance-Technologies-Foundation/clio/wiki/build-workspace)
+* [build-workspace](https://github.com/Advance-Technologies-Foundation/clio/wiki/build-workspace)
 
-* [Clear Redis DB](https://github.com/Advance-Technologies-Foundation/clio/wiki/clear-redis-db)
+* [clear-redis-db](https://github.com/Advance-Technologies-Foundation/clio/wiki/clear-redis-db)
 
-* [Reg web app](https://github.com/Advance-Technologies-Foundation/clio/wiki/reg-web-app)
+* [reg-web-app](https://github.com/Advance-Technologies-Foundation/clio/wiki/reg-web-app)
 
-* [Unreg web app](https://github.com/Advance-Technologies-Foundation/clio/wiki/unreg-web-app)
+* [unreg-web-app](https://github.com/Advance-Technologies-Foundation/clio/wiki/unreg-web-app)
