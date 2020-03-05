@@ -8,8 +8,6 @@
 
 ### Commands
 
-* [extract-pkg-zip](https://github.com/Advance-Technologies-Foundation/clio/wiki/extract-pkg-zip)
-
 * [restart-web-app](https://github.com/Advance-Technologies-Foundation/clio/wiki/Restart-web-app)
 
 * [ping-app](https://github.com/Advance-Technologies-Foundation/clio/wiki/Ping-app)
@@ -27,3 +25,5 @@
 * [show-web-app-list](https://github.com/Advance-Technologies-Foundation/clio/wiki/show-web-app-list)
 
 * [generate-pkg-zip](https://github.com/Advance-Technologies-Foundation/clio/wiki/generate-pkg-zip)
+
+* [extract-pkg-zip](https://github.com/Advance-Technologies-Foundation/clio/wiki/extract-pkg-zip)
