@@ -3,7 +3,7 @@
 
 ### Description
 
-Register a new web application settings or update existing.
+Register new web application settings or update existing.
 
 ### Synopsis
 `clio reg-web-app <ENVIRONMENT_NAME> -u http://mysite.creatio.com -l administrator -p password`
