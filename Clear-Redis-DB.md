@@ -1,4 +1,5 @@
-Command `clear-redis-db` clear web application(website) cache.
+### Short name
+`flushdb`
 
 ### Description
 
