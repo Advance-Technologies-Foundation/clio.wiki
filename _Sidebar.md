@@ -8,7 +8,7 @@
 
 ### Commands
 
-* [extract](https://github.com/Advance-Technologies-Foundation/clio/wiki/Extract-pkg-zip)
+* [extract-pkg-zip](https://github.com/Advance-Technologies-Foundation/clio/wiki/extract-pkg-zip)
 
 * [restart-web-app](https://github.com/Advance-Technologies-Foundation/clio/wiki/Restart-web-app)
 
