@@ -21,3 +21,5 @@
 * [Clear Redis DB](https://github.com/Advance-Technologies-Foundation/clio/wiki/clear-redis-db)
 
 * [Reg web app](https://github.com/Advance-Technologies-Foundation/clio/wiki/reg-web-app)
+
+* [Unreg web app](https://github.com/Advance-Technologies-Foundation/clio/wiki/unreg-web-app)
