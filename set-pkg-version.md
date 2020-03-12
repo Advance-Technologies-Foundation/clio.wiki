@@ -1,11 +1,11 @@
-### Short name
-`pkgversion`
-
 ### Description
 Set a specified package version into descriptor.json by specified package path.
 
 ### Synopsis
 `clio set-pkg-version <PACKAGE PATH> -v <PACKAGE VERSION>`
+
+### Short name
+`pkgversion`
 
 ### Options
 | Option name           | Alias | Description                                     |
