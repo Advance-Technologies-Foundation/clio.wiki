@@ -16,4 +16,4 @@ Set a specified package version into descriptor.json by specified package path.
 ### Examples
 Set a specified package version into descriptor.json by specified package path.
 
-`clio set-pkg-version C:/Packages/Base/` 7.8.1
+`clio set-pkg-version C:/Packages/Base/ -v 7.8.1`
