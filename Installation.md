@@ -8,7 +8,7 @@ For use in the development process, you must install via global NuGet tool
 
 ### Update
 
-`dotnet tool uninstall clio --global`
+`dotnet tool update clio --global`
 
 ### Uninstall
 
