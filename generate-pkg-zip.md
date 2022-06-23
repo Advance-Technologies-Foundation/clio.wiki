@@ -14,6 +14,7 @@
 |-----------------------|-------|-------------------------------------------------|
 | Package name (pos. 0) |       | Name/path of package folder                     |
 | --DestinationPath     | -d    | Destination path for result .gz file (Optional) |
+| --Packages            | -p    | List of packages                                |
 
 ### Examples
 Compress package to .gz file if the command runs from the package directory.
@@ -34,5 +35,5 @@ Compress package from specifying directory to specify .gz file
 
 Compress more than one packages to a single .gz file if the command runs from a directory that contains the package.
 
-`clio generate-pkg-zip <PACKAGE_NAME_1>,<PACKAGE_NAME_2>,<PACKAGE_NAME_3>`
+`clio generate-pkg-zip -p <PACKAGE_NAME_1>,<PACKAGE_NAME_2>,<PACKAGE_NAME_3>`
         
